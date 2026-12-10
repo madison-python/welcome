@@ -51,6 +51,14 @@ Learn more about the MadPy Code of Conduct:
 - ![](img/linkedin-logo.png){width="25px" fig-alt="LinkedIn"} [linkedin.com/company/madpy](https://linkedin.com/company/madpy)
 :::
 
+## MadPy Book Club
+
+![](https://madpy.com/static/images/bookclub-logo.png){fig-align="center" width="350px" fig-alt="MadPy Book Club logo"}
+
+::: {style="text-align: center;"}
+Join our book club!
+:::
+
 ## The Best Way to Help MadPy
 
 ### Talk to your employer about Sponsorship!
